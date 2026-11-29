@@ -1,4 +1,4 @@
-# **SmartNode Home Automation**  
+# **SmartNode - A Home Power Control System**  
 
 
 
